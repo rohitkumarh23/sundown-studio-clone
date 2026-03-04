@@ -1,0 +1,44 @@
+$mainColor: #EFEAE3;
+
+
+#page3 {
+    overflow: hidden;
+    width: 100%;
+    min-height: 100vh;
+    background-color: $mainColor;
+    padding: 4vw 0vw;
+}
+
+.elem {
+    height: 119px;
+    width: 100%;
+    position: relative;
+    padding: 0 2vw;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    border-bottom: 0.5px solid rgba(0, 0, 0, 0.208);
+    cursor: pointer;
+}
+
+.elem h2 {
+
+    position: relative;
+    z-index: 9;
+    font-size: 3vw;
+}
+
+
+#overlay {
+    width: 100%;
+    height: 100%;
+    background-color: #FF9831;
+    position: absolute;
+    top: -100%;
+    left: 0;
+    transition: all ease 0.2s;
+}
+
+.elem:hover #overlay {
+    top: 0;
+}

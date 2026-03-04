@@ -1,0 +1,100 @@
+#center {
+    height: 65vh;
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding-bottom: 2.5vw;
+}
+
+#left h3 {
+    width: 30vw;
+    font-size: 2vw;
+    line-height: 2.4vw;
+
+}
+
+#center h1 {
+    font-size: 10vw;
+    line-height: 8vw;
+    text-align: right;
+}
+
+#page1 video {
+    position: relative;
+    width: 100%;
+    border-radius: 30px;
+    margin-top: 3.9vw;
+}
+
+#hero-shape {
+    position: absolute;
+    width: 46vw;
+    height: 63vw;
+    right: 0;
+    top: 65vh;
+}
+
+#hero-1 {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #FE320A;
+    border-radius: 50%;
+    top: 4vh;
+    filter: blur(20px);
+
+}
+
+#hero-2 {
+    position: absolute;
+    width: 30vw;
+    height: 30vw;
+    background: linear-gradient(#FE320A, #fe3f0a);
+    border-radius: 50%;
+    filter: blur(25px);
+    animation-name: anime2;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: linear;
+    animation-duration: 6s;
+
+}
+
+#hero-3 {
+    position: absolute;
+    width: 30vw;
+    height: 30vw;
+    background: linear-gradient(#FE320A, #fe3f0a);
+    border-radius: 50%;
+    filter: blur(25px);
+    animation-name: anime1;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: linear;
+    animation-duration: 6s;
+
+
+}
+
+@keyframes anime1 {
+    from {
+        transform: translate(65%, -3%);
+    }
+
+    to {
+        transform: translate(0%, 10%);
+    }
+
+}
+
+@keyframes anime2 {
+    from {
+        transform: translate(5, -5%);
+    }
+
+    to {
+        transform: translate(-20%, 30%);
+    }
+
+}

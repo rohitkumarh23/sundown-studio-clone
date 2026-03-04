@@ -1,0 +1,84 @@
+$mainColor: #EFEAE3;
+
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#content {
+    width: 100%;
+    height: 110vh;
+    @include flex-center;
+    overflow: hidden;
+
+
+    background-color: $mainColor;
+
+
+
+    #parent {
+
+        height: 100vh;
+        background-color: #000;
+        color: white;
+        display: flex;
+        border-radius: 21px;
+        align-items: center;
+        margin: 0vw 2vw;
+
+
+        #child1 {
+            display: flex;
+            flex-direction: column;
+            padding: 0px 9vw;
+            gap: 14px;
+
+            #tabs {
+                position: relative;
+
+                border-left: 2px solid rgb(80, 74, 69);
+
+                #design {
+                    color: white;
+                }
+
+                #project,
+                #execution {
+                    margin-left: 1.5vw;
+                }
+
+
+                h3 {
+                    font-family: sans-serif;
+                    font-size: 4.5vw;
+                    font-weight: bolder;
+                    position: relative;
+                    cursor: pointer;
+                    color: rgb(80, 74, 69);
+                }
+
+
+            }
+
+            #paragraph {
+
+                .title {
+                    font-size: 15px;
+                    color: $mainColor;
+                    font-weight: bolder;
+                    line-height: 20px;
+
+                }
+
+            }
+        }
+
+        img {
+            width: 60%;
+            height: 100%;
+            background-size: cover;
+            border-radius: 21px;
+        }
+    }
+}

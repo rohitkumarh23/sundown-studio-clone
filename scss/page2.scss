@@ -1,0 +1,120 @@
+$mainColor: #EFEAE3;
+
+#page2 {
+    min-height: 100vh;
+    position: relative;
+    width: 100%;
+    background-color: $mainColor;
+    padding: 8vw 0;
+}
+
+#moving-text {
+    white-space: nowrap;
+    overflow-x: auto;
+}
+
+#moving-text::-webkit-scrollbar {
+    display: none;
+}
+
+#moving-text h1 {
+    font-size: 9vw;
+    display: inline-block;
+}
+
+.con {
+    white-space: nowrap;
+    display: inline-block;
+    animation-name: move;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+
+}
+
+#gola {
+    height: 70px;
+    display: inline-block;
+    width: 70px;
+    background-color: #FE320A;
+    border-radius: 50%;
+    margin: 1vw 2vw;
+}
+
+@keyframes move {
+
+    from {
+        transform: translateX(0);
+
+    }
+
+    to {
+        transform: translateX(-100%);
+
+    }
+
+}
+
+#page2-bottom {
+    height: 80vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4.5vw;
+}
+
+#page2-bottom h1 {
+    font-size: 4vw;
+    line-height: 4vw;
+    width: 60%;
+    z-index: 9;
+    position: relative;
+
+}
+
+#bottom-part2 {
+    width: 20%;
+    margin-right: 3vw;
+}
+
+#bottom-part2 img {
+    margin-top: 29vh;
+    width: 100%;
+    border-radius: 18px;
+}
+
+#bottom-part2 p {
+    width: 100%;
+    margin-top: 4.3vh;
+}
+
+#gooey {
+    height: 35vw;
+    width: 35vw;
+    background: linear-gradient(to top right, #FE330A, #FE5D1C);
+    position: absolute;
+    border-radius: 50%;
+    left: 25%;
+    top: 58%;
+    animation-name: gooey;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: ease-in-out;
+}
+
+
+
+
+@keyframes gooey {
+    from {
+        filter: blur(20px);
+        transform: translate(10%, -10%) skew(0);
+    }
+
+    to {
+        filter: blur(30px);
+        transform: translate(-10%, 10%) skew(-12deg);
+    }
+}
